@@ -1,2 +1,4 @@
 Welcome to the helloworld2 wiki!
-위키
+>> C/C++
+>> Java
+>> JavaScript
